@@ -11,16 +11,16 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend.app.db import (
+from app.db import (
     get_database_url,
     init_db,
     list_mitigation_logs,
     list_simulation_runs,
     update_mitigation_status,
 )
-from backend.app.ml.features import NOMINAL_KV
-from backend.app.ml.inference import get_ml_service
-from backend.app.schemas import (
+from app.ml.features import NOMINAL_KV
+from app.ml.inference import get_ml_service
+from app.schemas import (
     ExplainResponse,
     FeedersResponse,
     FeederStressDiagnostics,
@@ -35,8 +35,8 @@ from backend.app.schemas import (
     StressResponse,
     ThresholdBreach,
 )
-from backend.app.services.mitigation import log_and_execute_mitigation, recommend_mitigations
-from backend.app.services.simulator import (
+from app.services.mitigation import log_and_execute_mitigation, recommend_mitigations
+from app.services.simulator import (
     TRANSFORMER_TEMP_LIMIT_C,
     TRANSFORMER_TEMP_WARN_C,
     load_telemetry_frame,
