@@ -11,9 +11,9 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from backend.app.db import save_simulation_run
-from backend.app.ml.features import FEEDER_DEFAULT_RATED_CURRENT, NOMINAL_KV, normalize_telemetry_df
-from backend.app.ml.inference import GridFaultMLService, get_ml_service
+from app.db import save_simulation_run
+from app.ml.features import FEEDER_DEFAULT_RATED_CURRENT, NOMINAL_KV, normalize_telemetry_df
+from app.ml.inference import GridFaultMLService, get_ml_service
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_TELEMETRY_PATH = PROJECT_ROOT / "backend" / "data" / "grid_telemetry.parquet"

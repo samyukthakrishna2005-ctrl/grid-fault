@@ -14,9 +14,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from backend.app.ml.features import FAULT_RISK_FEATURES
-from backend.app.ml.inference import DEFAULT_ARTIFACTS_DIR, GridFaultMLService, classify_risk_tier
-from backend.app.ml.train import DEFAULT_DATA_PATH, train_all_models
+from app.ml.features import FAULT_RISK_FEATURES
+from app.ml.inference import DEFAULT_ARTIFACTS_DIR, GridFaultMLService, classify_risk_tier
+from app.ml.train import DEFAULT_DATA_PATH, train_all_models
 
 VALID_RISK_TIERS = {"Low", "Moderate", "High", "Critical"}
 

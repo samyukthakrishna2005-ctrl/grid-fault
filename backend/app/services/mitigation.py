@@ -8,9 +8,9 @@ from typing import Any
 
 import pandas as pd
 
-from backend.app.db import save_mitigation_log, update_mitigation_status
-from backend.app.ml.inference import GridFaultMLService, get_ml_service
-from backend.app.services.simulator import load_telemetry_frame, simulate_scenario
+from app.db import save_mitigation_log, update_mitigation_status
+from app.ml.inference import GridFaultMLService, get_ml_service
+from app.services.simulator import load_telemetry_frame, simulate_scenario
 
 # Adjacent tie-switch candidates per feeder for N-1 load transfers.
 ADJACENT_FEEDERS: dict[str, tuple[str, ...]] = {

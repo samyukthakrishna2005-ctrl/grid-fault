@@ -31,7 +31,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[3]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from backend.app.ml.features import (  # noqa: E402
+from app.ml.features import (  # noqa: E402
     FAULT_RISK_FEATURES,
     LOAD_FORECAST_FEATURES,
     build_fault_risk_features,

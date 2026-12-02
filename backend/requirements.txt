@@ -6,3 +6,4 @@ pyarrow==18.1.0
 lightgbm==4.5.0
 pydantic==2.10.4
 joblib
+scikit-learn 

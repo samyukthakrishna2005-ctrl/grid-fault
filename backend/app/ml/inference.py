@@ -12,7 +12,7 @@ import joblib
 import numpy as np
 import pandas as pd
 
-from backend.app.ml.features import (
+from app.ml.features import (
     FAULT_FEATURE_META,
     FAULT_RISK_FEATURES,
     LOAD_FORECAST_FEATURES,

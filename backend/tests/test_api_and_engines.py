@@ -13,9 +13,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from backend.app.db import init_db, list_mitigation_logs, list_simulation_runs
-from backend.app.main import app
-from backend.app.services.simulator import load_telemetry_frame
+from app.db import init_db, list_mitigation_logs, list_simulation_runs
+from app.main import app
+from app.services.simulator import load_telemetry_frame
 
 
 @pytest.fixture()
