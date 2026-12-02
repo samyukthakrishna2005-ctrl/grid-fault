@@ -1,0 +1,112 @@
+{
+  "dataset_path": "C:\\Users\\sam\\Desktop\\gridfault\\backend\\data\\grid_telemetry.parquet",
+  "dataset_rows": 8640,
+  "train_end_utc": "2026-10-30 23:20:00+00:00",
+  "val_end_utc": "2026-11-14 23:10:00+00:00",
+  "trained_at_utc": "2026-12-02T08:28:30.211559+00:00",
+  "load_forecasting": {
+    "split_rows": {
+      "train": 5088,
+      "validation": 1440,
+      "test": 1440
+    },
+    "one_step_test": {
+      "mae": 0.162,
+      "rmse": 0.2346,
+      "mape": 2.688
+    },
+    "baseline_ridge_one_step_test": {
+      "mae": 0.1833,
+      "rmse": 0.2534,
+      "mape": 3.036
+    },
+    "multi_horizon_test": {
+      "24h": {
+        "mae": 0.166,
+        "rmse": 0.2502,
+        "mape": 2.72
+      },
+      "48h": {
+        "mae": 0.1647,
+        "rmse": 0.2498,
+        "mape": 2.7
+      },
+      "72h": {
+        "mae": 0.1632,
+        "rmse": 0.248,
+        "mape": 2.675
+      }
+    },
+    "per_feeder_one_step_test": {
+      "FDR-01": {
+        "mae": 0.1957,
+        "rmse": 0.3247,
+        "mape": 2.704
+      },
+      "FDR-02": {
+        "mae": 0.1568,
+        "rmse": 0.1995,
+        "mape": 2.672
+      },
+      "FDR-03": {
+        "mae": 0.1599,
+        "rmse": 0.2123,
+        "mape": 1.65
+      },
+      "FDR-04": {
+        "mae": 0.1356,
+        "rmse": 0.1725,
+        "mape": 3.725
+      }
+    },
+    "horizon_residual_stds_mw": {
+      "h_1_24": 0.249,
+      "h_25_48": 0.248,
+      "h_49_72": 0.2426
+    }
+  },
+  "fault_risk_classification": {
+    "split_rows": {
+      "train": 5748,
+      "train_positives": 118,
+      "validation": 1440,
+      "validation_positives": 23,
+      "test": 1440,
+      "test_positives": 19
+    },
+    "calibration": {
+      "method": "platt_sigmoid_on_validation_log_odds",
+      "platt_slope": 2.630464,
+      "platt_intercept": 3.747962,
+      "val_brier_uncalibrated": 0.01252,
+      "test_brier_uncalibrated": 0.01044,
+      "test_brier_calibrated": 0.00769
+    },
+    "test_metrics": {
+      "roc_auc": 0.9203,
+      "pr_auc": 0.5535,
+      "brier_score": 0.00769,
+      "f1_at_50pct": 0.7027,
+      "precision_at_50pct": 0.7222,
+      "recall_at_50pct": 0.6842,
+      "recall_at_moderate_15pct": 0.6842
+    },
+    "top_feature_importances": {
+      "frequency_hz": 12,
+      "wind_speed_mps": 9,
+      "voltage_sag_pct": 8,
+      "neutral_current_delta_3h": 8,
+      "reactive_power_mvar": 6,
+      "thd_delta_3h": 6,
+      "voltage_delta_3h": 5,
+      "hour_cos": 5,
+      "voltage_kv": 4,
+      "humidity_pct": 4
+    }
+  },
+  "artifacts": {
+    "load_forecaster": "C:\\Users\\sam\\Desktop\\gridfault\\backend\\app\\ml\\artifacts\\load_forecaster.joblib",
+    "fault_classifier": "C:\\Users\\sam\\Desktop\\gridfault\\backend\\app\\ml\\artifacts\\fault_classifier.joblib",
+    "metrics": "C:\\Users\\sam\\Desktop\\gridfault\\backend\\app\\ml\\artifacts\\metrics.json"
+  }
+}
